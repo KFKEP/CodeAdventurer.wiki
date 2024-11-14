@@ -6,26 +6,41 @@
 
 > **УВАГА!** Більш нові версії Кодикса не можут підтримуватись старими версіями VS.
 
+
 ***
+
+
 
 # Основні функції
 
-## тест1
+## setMap(string fileName);
 
-## тест2
+## rendering();
+
+## turnLeft();/turnRight();
+
+## step();
+
+## collectBeep();
 
 ***
 
 # Додаткові функції
 
-## тест3
+## frontCheck();
 
-## тест4
+## checkForBeep();
 
 ***
 
 # Системні функції
 
-## тест5
+## readMapFromFile();
 
-## тест6
+## copyMap();
+
+## converter(vector<char> data);
+
+## placePlayerOnMap(vector<vector<char>>& map);
+
+## displayMap(const vector<vector<char>>& map);
